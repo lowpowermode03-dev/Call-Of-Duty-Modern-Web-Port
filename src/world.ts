@@ -23,7 +23,7 @@ export function createTrainingRange(): WorldMesh {
   };
 
   // Broad concrete floor.
-  quad([-45,0,-45],[45,0,-45],[45,0,45],[-45,0,45],[0.19,0.23,0.24]);
+  quad([-45,0,45],[45,0,45],[45,0,-45],[-45,0,-45],[0.19,0.23,0.24]);
   // Low cover and original greybox structures.
   box(0,0,-13,10,3,1.2,[0.32,0.38,0.37]);
   box(-8,0,-19,3.2,2.4,3.2,[0.28,0.34,0.34]);
