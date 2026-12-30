@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090d10" />
+    <meta name="description" content="An independent WebGPU-first browser FPS prototype." />
+    <title>Modern Web Port — Training Range</title>
+  </head>
+  <body>
+    <main id="app">
+      <section class="game-shell" aria-label="Game view">
+        <canvas id="game" aria-label="WebGPU first-person training range"></canvas>
+        <div class="topline">
+          <div class="brand"><span class="brand-mark">MW</span><span>MODERN WEB PORT</span></div>
+          <div class="status"><span class="live-dot"></span><span id="renderer-status">INITIALIZING GPU</span></div>
+        </div>
+        <div class="crosshair" aria-hidden="true"><i></i><b></b></div>
+        <div class="hud">
+          <div class="hud-left"><span class="hud-label">TRAINING RANGE</span><strong>01 <small>/ 01</small></strong></div>
+          <div class="hud-center" id="hint">CLICK TO DEPLOY</div>
+          <div class="hud-right"><span class="hud-label">FRAME RATE</span><strong id="fps">— <small>FPS</small></strong></div>
+        </div>
+        <div id="error-panel" class="error-panel" hidden></div>
+      </section>
+      <footer class="controls"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> MOVE</span><span><kbd>MOUSE</kbd> LOOK</span><span><kbd>SHIFT</kbd> SPRINT</span><span><kbd>ESC</kbd> RELEASE</span><span class="build-tag">WEBGPU / WGSL</span></footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
